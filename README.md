@@ -1,1 +1,87 @@
-Awesome Browsers 🌐A curated list of modern, experimental, and specialized web browsers. Because let’s face it: the "Chrome-monopoly" is getting a bit stale, and your workflow deserves better.📊 Comparison At A GlanceBrowserCore EnginePrimary FocusBest For...ArcChromiumSpatial UIOrganization & AestheticsZenFirefoxMinimalistFirefox fans who want "Arc" vibesLibrewolfFirefoxHardened PrivacyOut-of-the-box securityGoLoginOrbita (Chromium)Multi-accountingDigital marketing & Stealth profilesMullvadFirefoxAnonymityAnti-fingerprintingNyxtWebKit/LispInfinite ModdingPower users & Keyboard-junkiesIslandChromiumEnterpriseCorporate security & ComplianceStackChromiumMulti-taskingManaging 50+ tabs in cardsOmega Ω™Native (Mac)Ultra-lightweightMac purists & Privacy hawksDeta SurfPersonal Cloud"Internet OS"Building a personal web spaceGenSparkAI-NativeSearch SynthesisFinding answers without clicking📂 Categories🤖 AI-Integrated BrowsersThese browsers don't just "have a sidebar"; they are built around AI agents and LLMs.ChatGPT Atlas: OpenAI's native entry into the browser-as-an-agent space.Perplexity Comet: A search-first browsing experience.Fellou: Privacy-focused AI browsing.NeoToday: High-speed, AI-enhanced discovery.BrowserOS: An open-source take on the browser as an operating system.🛡️ Privacy & Anti-DetectionWhen you want to blend in or disappear entirely.GoLogin: Uses the "Orbita" engine to create unique digital fingerprints for every profile—perfect for managing multiple social media or ad accounts.Mullvad Browser: Built with the Tor Project, but for the "clearnet."Librewolf: Firefox, but stripped of all the telemetry and "bloat."MultiLogin: A premium standard for managing multiple digital identities without getting flagged.Strawberry Browser: A lightweight, niche privacy project.🧪 Experimental & SpatialBrowsers that rethink what a "window" or "tab" should look like.Opera Neon: A physics-based concept browser that still feels futuristic.Opera Air: A lightweight, modular experimental build.Helium: A floating, translucent browser for passive watching/coding.Glide: Focused on fluid motion and speed.Browser Horse: A minimalist, somewhat cryptic browsing experiment.💼 Professional & EnterpriseMicrosoft Edge: The reliable workhorse for deep Windows/Office integration.Island: The "Enterprise Browser" designed for managed security.Bright Data: Specialized tools for automated browsing and data extraction.📚 Essential ResearchBefore you switch your default, check out these deep dives:PrivacyTests.org: The gold standard for seeing which browsers actually protect your data.Just The Browser: A directory and comparison tool for the "alt-browser" scene.Videos:The State of Browsers in 2025/2026Why everyone is building a new browser🛠 ContributingHave a niche browser I missed?Fork the repo.Add your link (with a brief description of why it's "awesome").Open a Pull Request.
+Great choice—**GoLogin** is a heavy hitter in the anti-detection and multi-accounting space. I've added it to the comparison table and the privacy category.
+
+---
+
+# Awesome Browsers 🌐
+
+A curated list of modern, experimental, and specialized web browsers. Because let’s face it: the "Chrome-monopoly" is getting a bit stale, and your workflow deserves better.
+
+## 📊 Comparison At A Glance
+
+| Browser | Core Engine | Primary Focus | Best For... |
+| --- | --- | --- | --- |
+| **[Arc](https://arc.net)** | Chromium | Spatial UI | Organization & Aesthetics |
+| **[Zen](https://zen-browser.app/)** | Firefox | Minimalist | Firefox fans who want "Arc" vibes |
+| **[Librewolf](https://librewolf.net)** | Firefox | Hardened Privacy | Out-of-the-box security |
+| **[GoLogin](https://gologin.com/)** | Orbita (Chromium) | Multi-accounting | Digital marketing & Stealth profiles |
+| **[Mullvad](https://mullvad.net/de/browser)** | Firefox | Anonymity | Anti-fingerprinting |
+| **[Nyxt](https://nyxt.atlas.engineer/)** | WebKit/Lisp | Infinite Modding | Power users & Keyboard-junkies |
+| **[Island](https://www.island.io/)** | Chromium | Enterprise | Corporate security & Compliance |
+| **[Stack](https://stackbrowser.com/)** | Chromium | Multi-tasking | Managing 50+ tabs in cards |
+| **[Omega Ω™](https://justthebrowser.com/)** | Native (Mac) | Ultra-lightweight | Mac purists & Privacy hawks |
+| **[Deta Surf](https://deta.surf/)** | Personal Cloud | "Internet OS" | Building a personal web space |
+| **[GenSpark](https://www.genspark.ai/browser)** | AI-Native | Search Synthesis | Finding answers without clicking |
+
+---
+
+## 📂 Categories
+
+### 🤖 AI-Integrated Browsers
+
+These browsers don't just "have a sidebar"; they are built around AI agents and LLMs.
+
+* **[ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/)**: OpenAI's native entry into the browser-as-an-agent space.
+* **[Perplexity Comet](https://www.perplexity.ai/comet)**: A search-first browsing experience.
+* **[Fellou](https://fellou.ai/)**: Privacy-focused AI browsing.
+* **[NeoToday](https://neotoday.ai/)**: High-speed, AI-enhanced discovery.
+* **[BrowserOS](https://github.com/browseros-ai/BrowserOS)**: An open-source take on the browser as an operating system.
+
+### 🛡️ Privacy & Anti-Detection
+
+When you want to blend in or disappear entirely.
+
+* **[GoLogin](https://gologin.com/)**: Uses the "Orbita" engine to create unique digital fingerprints for every profile—perfect for managing multiple social media or ad accounts.
+* **[Mullvad Browser](https://mullvad.net/de/browser)**: Built with the Tor Project, but for the "clearnet."
+* **[Librewolf](https://librewolf.net)**: Firefox, but stripped of all the telemetry and "bloat."
+* **[MultiLogin](https://multilogin.com/)**: A premium standard for managing multiple digital identities without getting flagged.
+* **[Strawberry Browser](https://strawberrybrowser.com/)**: A lightweight, niche privacy project.
+
+### 🧪 Experimental & Spatial
+
+Browsers that rethink what a "window" or "tab" should look like.
+
+* **[Opera Neon](https://www.operaneon.com/)**: A physics-based concept browser that still feels futuristic.
+* **[Opera Air](https://www.opera.com/air)**: A lightweight, modular experimental build.
+* **[Helium](https://helium.computer/)**: A floating, translucent browser for passive watching/coding.
+* **[Glide](https://glide-browser.app/)**: Focused on fluid motion and speed.
+* **[Browser Horse](https://browser.horse/)**: A minimalist, somewhat cryptic browsing experiment.
+
+### 💼 Professional & Enterprise
+
+* **[Microsoft Edge](https://www.microsoft.com/en-us/edge/)**: The reliable workhorse for deep Windows/Office integration.
+* **[Island](https://www.island.io/)**: The "Enterprise Browser" designed for managed security.
+* **[Bright Data](https://brightdata.com/integration)**: Specialized tools for automated browsing and data extraction.
+
+---
+
+## 📚 Essential Research
+
+Before you switch your default, check out these deep dives:
+
+* **[PrivacyTests.org](https://privacytests.org/)**: The gold standard for seeing which browsers actually protect your data.
+* **[Just The Browser](https://justthebrowser.com/)**: A directory and comparison tool for the "alt-browser" scene.
+* **Videos**:
+* [The State of Browsers in 2025/2026](https://www.youtube.com/watch?v=jAjqj5iiyfw)
+* [Why everyone is building a new browser](https://www.youtube.com/watch?v=dPUzOQdUFSg)
+
+
+
+---
+
+## 🛠 Contributing
+
+Have a niche browser I missed?
+
+1. Fork the repo.
+2. Add your link (with a brief description of why it's "awesome").
+3. Open a Pull Request.
