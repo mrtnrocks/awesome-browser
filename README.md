@@ -1,7 +1,3 @@
-Great choice—**GoLogin** is a heavy hitter in the anti-detection and multi-accounting space. I've added it to the comparison table and the privacy category.
-
----
-
 # Awesome Browsers 🌐
 
 A curated list of modern, experimental, and specialized web browsers. Because let’s face it: the "Chrome-monopoly" is getting a bit stale, and your workflow deserves better.
@@ -13,7 +9,9 @@ A curated list of modern, experimental, and specialized web browsers. Because le
 | **[Arc](https://arc.net)** | Chromium | Spatial UI | Organization & Aesthetics |
 | **[Zen](https://zen-browser.app/)** | Firefox | Minimalist | Firefox fans who want "Arc" vibes |
 | **[Librewolf](https://librewolf.net)** | Firefox | Hardened Privacy | Out-of-the-box security |
-| **[GoLogin](https://gologin.com/)** | Orbita (Chromium) | Multi-accounting | Digital marketing & Stealth profiles |
+| **[GoLogin](https://gologin.com/)** | Orbita (Chromium) | Multi-accounting | Digital marketing & Stealth profiles |  
+| **[CloakBrowser](https://cloakbrowser.dev/)** | Chromium | Stealth & Automation | Bypassing bot detection with AI agents |  
+| **[AdsPower](https://www.adspower.com/)** | Chromium/Firefox | Anti-Detection | Multi-account management & Automation |
 | **[Mullvad](https://mullvad.net/de/browser)** | Firefox | Anonymity | Anti-fingerprinting |
 | **[Nyxt](https://nyxt.atlas.engineer/)** | WebKit/Lisp | Infinite Modding | Power users & Keyboard-junkies |
 | **[Island](https://www.island.io/)** | Chromium | Enterprise | Corporate security & Compliance |
@@ -41,6 +39,8 @@ These browsers don't just "have a sidebar"; they are built around AI agents and 
 When you want to blend in or disappear entirely.
 
 * **[GoLogin](https://gologin.com/)**: Uses the "Orbita" engine to create unique digital fingerprints for every profile—perfect for managing multiple social media or ad accounts.
+* **[AdsPower](https://www.adspower.com/)**: A robust antidetect browser offering both Chromium and Firefox cores, designed for scaling multi-account operations, e-commerce, and automation without getting banned.
+* * **[CloakBrowser](https://cloakbrowser.dev/)**: A stealth Chromium binary patched at the C++ source level to bypass bot detection, functioning as a drop-in replacement for automation tools and AI agents.  
 * **[Mullvad Browser](https://mullvad.net/de/browser)**: Built with the Tor Project, but for the "clearnet."
 * **[Librewolf](https://librewolf.net)**: Firefox, but stripped of all the telemetry and "bloat."
 * **[MultiLogin](https://multilogin.com/)**: A premium standard for managing multiple digital identities without getting flagged.
