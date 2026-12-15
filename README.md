@@ -33,6 +33,7 @@ These browsers don't just "have a sidebar"; they are built around AI agents and 
 * **[Fellou](https://fellou.ai/)**: Privacy-focused AI browsing.
 * **[NeoToday](https://neotoday.ai/)**: High-speed, AI-enhanced discovery.
 * **[BrowserOS](https://github.com/browseros-ai/BrowserOS)**: An open-source take on the browser as an operating system.
+* **[Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)**: Open-source Chromium browser with a multi-window assistant and separate profiles for testing web apps with AI agents.
 
 ### 🛡️ Privacy & Anti-Detection
 
